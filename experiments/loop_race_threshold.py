@@ -103,7 +103,7 @@ class Plot():
         b_fin = g**11 / (g**2 * (1 - g**(5 * n)) / (1 - g**5) - g**2)  # finite horizon of 100 steps
         return b_inf, b_fin
 
-    def plot(self, path="loop_race_threshold.png"):
+    def plot(self, path="figures/loop_race_threshold.png"):
         PR = np.zeros((len(self.seeds), len(self.b)))
         TR = np.zeros((len(self.seeds), len(self.b)))
         for i, seed in enumerate(self.seeds):
