@@ -1,0 +1,21 @@
+[project]
+name = "goodhart-gym"
+version = "0.1.0"
+description ="Gymnasium environments with misspecified rewards for studying reward hacking."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "gymnasium[classic-control]>=1.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
